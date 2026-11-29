@@ -81,7 +81,7 @@ Assignment3/
 | Roll No.    | Name             | Role   | Vercel URL                                               | GitHub URL |
 |-------------|------------------|--------|----------------------------------------------------------|----------------------------------------
 | 04072413004 | Mahnoor          | Leader |https://wadcs324assignment3.vercel.app/pages/html/index.html                    | https://github.com/Noor-1298/WAD-CS324      |
-| 04072413xyz | Asma Waseem      | Member |https://wad324-psi.vercel.app/?utm_source=chatgpt.com|https://github.com/asma42413009-alt/WAD-CS324/tree/main/Assignment3|
+| 04072413xyz | Asma Waseem      | Member |https://wad324-psi.vercel.app/|https://github.com/asma42413009-alt/WAD-CS324/tree/main/Assignment3|
 | 04072413xyz | Syeda Saira Shah | Member |https://wadcs324-ivory.vercel.app/                                        |https://saira-sh-ah.github.io/WAD-CS324/                                       |
 
 ## Contributions
